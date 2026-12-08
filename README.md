@@ -28,6 +28,17 @@ In the same directory, run the final script for the line, which creates the thre
 line_2025.sh
 ```
 
+## Pacific track map
+To remake the map of every PX06, PX09, PX13, PX31 and PX39 cruise, go to the xbt data root (the folder with `etopo5.nc` and `p09/`), write the Ferret script, and run it:
+
+```
+cd /data/xbt
+mk_pacific_trackmap.sh
+pyferret -nodisplay -script pacific_tracks.fer
+```
+
+This makes `pacific_tracks.png`. Cruises with no `stnpos.fer` (not yet through `run_image_gen.sh`) are skipped and listed. PX39 (Hawaii-Seattle) has no folder of its own; those cruises are in `p09`.
+
 ## Lines
 This code has been tested on the following lines
 
